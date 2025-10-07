@@ -1,0 +1,371 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+main{
+    width: 100vw;
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+main .left_section{
+    width: 55%;
+    padding: 30px 70px;
+    background-color: rgb(255, 255, 255);
+    overflow: hidden;
+}
+main .right_section{
+    width: 45%;
+    padding: 30px;
+    background-color: rgb(180, 230, 255);
+    overflow: auto;
+}
+main .right_section .top_cv{
+    height: 200px;
+    width: 100%;
+    background-color:#546167;
+    position: relative;
+}
+main .right_section .top_cv h2{
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    font-size: 35px;
+    padding: 30px 0px 10px 0px;
+}
+main .right_section .top_cv p{
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+main .right_section .top_cv .image{
+    position: absolute;
+    height: 130px;
+    width: 130px;
+    border-radius: 999px;
+    border: 6px solid white;
+    left: 39.5%;
+    top: 63.5% ;
+    background-color: rgb(59, 62, 62);
+}
+main .right_section .top_cv .image img{
+    height: 100%;
+    width: 100%;
+    border-radius: 999px;
+}
+main .right_section .cv1{
+    height: 100px;
+    background-color: #ebecee;           
+    display: flex;
+    justify-content: space-between;
+    color: #212b2d;
+}
+main .right_section .cv1 .left{
+    height: 100%;
+    width: 50%;
+    border: 6px solid white;
+    border-radius: 0px 0px 999px 0px;
+    background-color: #ebecee;
+}
+main .right_section .cv1 .right{
+    height: 100%;
+    width: 50%;
+    border: 6px solid white;
+    background-color: #ebecee;
+    border-radius: 0px 0px 0px 999px;
+}
+main .right_section .cv1 .left i{
+    margin: 0px 7px 0px 20px;
+}
+main .right_section .cv1 .left .info1{
+     height: 52%;
+     width: 100%;
+     display: flex;
+     align-items: center;
+    border-bottom: 1px solid black;
+    font-size: 13px;
+}
+main .right_section .cv1 .left .info2{
+     height: 48%;
+     width: 100%;
+     display: flex;
+     align-items: center;
+     font-size: 13px;
+}
+main .right_section .cv1 .right i{
+    margin: 0px 7px 0px 90px;
+}
+main .right_section .cv1 .right .info1{
+     height: 52%;
+     width: 100%;
+     display: flex;
+     align-items: center;
+    border-bottom: 1px solid black;
+    font-size: 13px;
+}
+main .right_section .cv1 .right .info2{
+     height: 48%;
+     width: 100%;
+     display: flex;
+     align-items: center;
+     font-size: 13px;
+}
+main .right_section .main_contain{
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 20px;
+  background-color: #ebecee;
+  color: #212b2d;
+}
+main .right_section .main_contain .left{
+    width: 40%;
+    height: 100vh;
+}
+main .right_section .main_contain .right{
+    width: 50%;
+    height: 100vh;
+}
+/* about */
+main .right_section .main_contain .left .about_me{
+    font-size: 25px;
+    border-bottom: 2px solid #212b2d;
+    padding-bottom: 5px;
+}
+main .right_section .main_contain .left .about_me .about{
+    margin: 0px 20px 0px 0px;
+}
+main .right_section .main_contain .left .about_self{
+    text-align: justify;
+    padding: 13px 0px;
+    line-height: 22px;
+}
+/* skill */
+main .right_section .main_contain .left .my_skill{
+    font-size: 25px;
+    border-bottom: 2px solid #212b2d;
+    padding-bottom: 5px;
+    margin-top: 25px;   
+}
+main .right_section .main_contain .left .my_skill .skill{
+    margin: 0px 20px 0px 0px;
+}
+main .right_section .main_contain .left .main_progress{
+    padding: 13px 0px;
+}
+.main_contain .left .main_progress .sub_progress{
+    margin-bottom: 10px;
+}
+.main_contain .left .main_progress .sub_progress p{
+    font-size: 12px;
+}
+.main_contain .left .main_progress .sub_progress progress{
+    width: 100%;
+    height: 13px;
+}
+/* awards */
+.main_contain .left .main_awards{
+    font-size: 25px;
+    border-bottom: 2px solid #212b2d;
+    padding-bottom: 5px;
+    margin-top: 25px;   
+}
+.main_contain .left .main_awards .awards{
+    margin: 0px 20px 0px 0px;
+}
+.main_contain .left .sub_awards{
+    margin-bottom: 11px;
+    border-left: 2px solid gray;
+    margin-top: 13px;
+    padding-left: 5px;
+}
+.main_contain .left .sub_awards .p1{
+    font-size: 14px;
+    font-weight: bold;
+}
+.main_contain .left .sub_awards .p2{
+    font-size: 12px;
+}
+
+/* language */
+main .right_section .main_contain .left .main_Language{
+    font-size: 25px;
+    border-bottom: 2px solid #212b2d;
+    padding-bottom: 5px;
+    margin-top: 25px; 
+}
+.main_contain .left .main_Language .Language{
+        margin: 0px 20px 0px 0px;
+}
+.main_contain .left .langu{
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 15px;
+}
+.main_contain .left .langu .lan{
+    margin: 13px 13px 0px 0px;
+}
+.main_contain .left .langu .lan .lan_i{
+    margin-right: 1px;
+}
+
+/* EDUCATIO */
+main .right_section .main_contain .right .main_education{
+    font-size: 25px;
+    border-bottom: 2px solid #212b2d;
+    padding-bottom: 5px; 
+}
+.main_contain .right .main_education .education{
+    margin: 0px 20px 0px 0px;
+}
+.main_contain .right .sub_education{
+    margin-bottom: 40px;
+}
+.main_contain .right .sub_education .module_education{
+   margin: 13px 0px 21px 0px;
+   display: flex;
+   position: relative;
+}
+.right .sub_education .module_education .point{
+    width: 30%;  
+    padding-right: 5px; 
+    border-right: 2px solid gray;
+    display: flex;
+    align-items: center;
+    position: relative;
+    font-size: 13px;
+}
+.right .sub_education .module_education .point::after{
+    position: absolute;
+    content: '';
+    top: 0%;
+    right: -4%;
+    padding: 2.5px;
+    border-radius: 999px;
+    background-color: black;
+}
+.right .sub_education .module_education .point::before{
+    position: absolute;
+    content: '';
+    top: 100%;
+    right: -4%;
+    padding: 2.5px;
+    border-radius: 999px;
+    background-color: black;
+}
+.right .sub_education .module_education .contain{
+    width: 70%;
+    padding: 2px 0px 2px 10px;
+}
+.right .sub_education .module_education .contain .p1{
+    font-weight: bold;
+    font-size: 14px;
+}
+.right .sub_education .module_education .contain .p2{
+  font-size: 12px;
+}
+.right .sub_education .module_education .years{
+    position: absolute;
+    top: 0%;
+    right: 0%;
+    font-size: 8px;
+    display: flex;
+    background-color: black;
+    border-radius: 999px 0px 0px 0px;
+    color: white;
+    padding: 4px 4px 4px 9px;
+}
+
+/* HOBBIES & */
+main .right_section .main_contain .right .main_hobbies{
+    font-size: 25px;
+    border-bottom: 2px solid #212b2d;
+    padding-bottom: 5px; 
+}
+.main_contain .right .main_hobbies .hobbies{
+    margin: 0px 20px 0px 0px;
+}
+.main_contain .right .sub_hobbies{
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+.main_contain .right .sub_hobbies .hobbi{
+    text-align: center;
+    margin: 13px 13px 0px 0px;
+}
+
+/* end cv design */
+
+/* start input fild */
+main .left_section h2{
+    font-family: cursive;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 26px;
+}
+main .left_section h2 span{
+    color: blue;
+    font-family: cursive;
+}
+main .left_section .tow_imput_fild{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: 30px 0px;
+}
+main .left_section .tow_imput_fild label{
+    font-size: 15px;
+    color: rgb(98, 98, 98);
+}
+main .left_section .tow_imput_fild input{
+    outline: none;
+    border: 1px solid #54616714;
+    padding: 13px;
+    width: 320px;
+    border-radius: 10px;
+    border-bottom: 2px solid#54616714;
+    border-left: 2px solid rgba(0, 149, 255, 0.473);
+    border-right: 2px solid rgba(0, 149, 255, 0.473);
+    background-color: #b5c7ca15;
+    margin-top: 6px;
+    transition: .5s all ease;
+    font-size: 15px;
+    color: #212b2dbc;
+}
+main .left_section .tow_imput_fild input:hover{
+    border-bottom: 2px solid rgba(0, 149, 255, 0.473);
+}
+main .left_section .img_input{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+main .left_section .img_input .left{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+main .left_section .img_input .left .input_img{
+    height: 100px;
+    width: 100px;
+    border-radius: 20px;
+    background-color: #8b9b9f7c;
+}
+main .left_section .img_input .left .name_img{
+    font-size: 20px;
+    margin-left: 25px;
+}
+main .left_section .img_input .left .name_img button{
+    padding: 10px 30px;
+    border: none;
+    font-weight: bold;
+    font-size: 17px;
+    border-radius: 20px;
+    background-color: yellow;
+    margin-top: 15px;
+}
+
